@@ -1,0 +1,77 @@
+[track]
+title = "Example transmission"
+artist = "Example Artist"
+declared_duration = "06:48"
+requirements_basis = "Artist-declared arrangement intent, captured during a listening review."
+
+[[sections]]
+id = "opening"
+position = 1
+start = "00:00"
+end = "01:00"
+label = "Opening"
+kind = "music"
+energy = 2
+purpose = "Establish pulse and room for the first texture."
+state = "locked"
+notes = ""
+
+[[sections]]
+id = "pressure"
+position = 2
+start = "01:00"
+end = "02:30"
+label = "Pressure"
+kind = "music"
+energy = 4
+purpose = "Bring the main rhythmic language into focus."
+state = "locked"
+notes = ""
+
+[[sections]]
+id = "withdrawal"
+position = 3
+start = "02:30"
+end = "03:20"
+label = "Withdrawal"
+kind = "space"
+energy = 2
+purpose = "Reduce the layer count before the next climb."
+state = "locked"
+notes = ""
+
+[[sections]]
+id = "climb"
+position = 4
+start = "03:20"
+end = "04:55"
+label = "Climb"
+kind = "music"
+energy = 7
+purpose = "Restore movement and intensify the central gesture."
+state = "locked"
+notes = ""
+
+[[sections]]
+id = "peak"
+position = 5
+start = "04:55"
+end = "06:00"
+label = "Peak"
+kind = "music"
+energy = 9
+purpose = "Present the complete intended tension."
+state = "locked"
+notes = ""
+
+[[sections]]
+id = "release"
+position = 6
+start = "06:00"
+end = "06:48"
+label = "Release"
+kind = "music"
+energy = 4
+purpose = "Make space for the last sustained texture."
+state = "locked"
+notes = ""
