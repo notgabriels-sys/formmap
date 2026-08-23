@@ -5,6 +5,8 @@ Offline declared track-arrangement and energy-map validation for creative review
 
 ---
 
+---
+
 <!-- funnel-footer -->
 Part of the Gabriel Tools + Code catalog — [browse all tools, products, repositories, and services](https://gabriel-tools-and-code.notgabriels960914.chatgpt.site/).
 
